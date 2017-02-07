@@ -8,6 +8,6 @@ Until the next laboratory session, no work distribution is going to be done.
 ## Brief design 
 One basic UML diagram has been made by the integrants of the group. Although, It's expected to change a lot in the future.
 ## Selection of technologies 
-Maven, instead of Gradle and of course, Spring IDE for Eclipse, will be the technologies used in this project.
+Maven, instead of Gradle and, of course, Spring IDE for Eclipse, will be the technologies used in this project.
 ## Conclusion
 The first contact has been very useful to start the communication between the developers of the project and to be able to take advantage to the next laboratory session.
