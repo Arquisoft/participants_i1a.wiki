@@ -11,3 +11,11 @@ One basic UML diagram has been made by the integrants of the group. Although, It
 Maven, instead of Gradle and, of course, Spring IDE for Eclipse, will be the technologies used in this project.
 ## Conclusion
 The first contact has been very useful to start the communication between the developers of the project and to be able to take advantage of the next laboratory session.
+
+# Meeting 2
+## Work distribution
+The whole team discussed about the work to do for the first deliverable, and distributed the work.
+Jorge: Cambiar contraseña
+Gonzalo: Página de inicio, XML
+Julián: Seguridad, contenido validación
+Sergio: Autenticación
